@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael rockbot | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./media/mypicture.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+</head>
+<body>
+    <header id="home" class="hero">
+        <nav class="navbar">
+        <div class="logo"><span id="logo"></span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+        <div class="hero-content">
+            <img src="./media/mypicture.jpg" alt="Abodunrin Michael rockbot" class="profile-img" height="400" width="300">
+            <h1>Michael rockbot</h1>
+            <p>Frontend Web Developer | programmer | Editor</p>
+            <a href="#contact"><button class="cta">Hire Me</button></a>&nbsp;<a href="#projects"><button class="cta">View My Work</button></a>
+        </div>
+    </header>
+    <main>
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>Hi, I'm Michael, a passionate frontend Web developer and programmer with expertise in building responsive, user-friendly web applications. I specialize in HTML, CSS, and JavaScript, with a keen eye for design best practices and still studing more programming field.</p>
+        </section>
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Project 1</h3><br>
+                    <h4>A modern landing page design with animations.</h4>
+                    <div class="carousel" data-carousel="1">
+                        <div class="slide active"><img src="./media/Restuarant_website_1.png"></div>
+                        <div class="slide active"><img src="./media/A_mordern_resturant_fronted_website.jpeg"></div>
+                        <div class="slide"><img src="./media/Modern_landing_page_design.jpeg"></div>
+                        <div class="slide"><img src="./media/Modern_website_for_school.jpeg"></div>
+                        <div class="slide"><img src="./media/Landing_page_design_animations.jpeg"></div>
+                        <div class="slide"><img src="./media/Modern_website_for_school_2.jpeg"></div>
+                        <div class="arrow left" onclick="changeSlide(-1, 1)">&#10094;</div>
+                        <div class="arrow right" onclick="changeSlide(1, 1)">&#10095;</div>
+                    </div>
+                    <h5>Have a project in mind?Let's work together <a href="#contact">Click here</a>.</h5>
+                </div> 
+                <div class="project-card">
+                    <h3>Project 2</h3><br>
+                    <p><h4>Portfolio Websites</h4><br>
+                    <div class="carousel" data-carousel="2">
+                        <div class="slide active"><img src="./media/Portfolio_landing_page.png"></div>
+                        <div class="slide"><img src="./media/Portfolio_website_1.png"></div>
+                        <div class="arrow left" onclick="changeSlide(-1, 2)">&#10094;</div>
+                        <div class="arrow right" onclick="changeSlide(1, 2)">&#10095;</div>
+                    </div>
+                    <h5>Have a project in mind?Let's work together <a href="#contact">Click here</a>.</h5>
+                </div>
+                <div class="project-card">
+                    <h3>Project 3</h3><br>
+                    <p><h4>E-commerce Websites</h4><br>
+                    <div class="carousel" data-carousel="3">
+                        <div class="slide active"><img src="./media/E-commerce-website_2.png"></div>
+                        <div class="slide"><img src="./media/E-commerce_website_1.png"></div>
+                        <div class="slide"><img src="./media/E-commerce_website_1.png"></div>
+                        <div class="arrow left" onclick="changeSlide(-1, 3)">&#10094;</div>
+                        <div class="arrow right" onclick="changeSlide(1, 3)">&#10095;</div>
+                    </div>  
+                    <h5>Have a project in mind?Let's work together <a href="#contact">Click here</a>.</h5>
+                </div>
+                <div class="project-card">
+                    <h3>Project 4</h3><br>
+                    <p><h4>Picture Editing and Graphics Design</h4><br>
+                    <div class="carousel" data-carousel="4">
+                        <div class="slide active"><img src="./media/Photo_editing.png"></div>
+                        <div class="slide"><img src="./media/logo_1.png"></div>
+                        <div class="slide"><img src="./media/logo_2.png"></div>
+                        <div class="slide"><img src="./media/logo_3.png"></div>
+                        <div class="slide"><img src="./media/logo_4.png"></div>
+                        <div class="arrow left" onclick="changeSlide(-1, 4)">&#10094;</div>
+                        <div class="arrow right" onclick="changeSlide(1, 4)">&#10095;</div>
+                    </div>  
+                    <h5>Have a project in mind?Let's work together <a href="#contact">Click here</a>.</h5>
+                </div>
+                <div class="project-card">
+                    <h3>Project 5</h3><br>
+                    <p><h4>Travling Landing Websites</h4><br>
+                    <div class="carousel" data-carousel="5">
+                        <div class="slide active"><img src="./media/Travel_landing_page_1.png"></div>
+                        <div class="slide"><img src="./media/Adventure_travel_landing_page.png"></div>
+                        <div class="slide"><img src="./media/Beach_travel_landing_page.png"></div>
+                        <div class="slide"><img src="./media/mountain_travel_landing_page.png"></div>
+                        <div class="arrow left" onclick="changeSlide(-1, 5)">&#10094;</div>
+                        <div class="arrow right" onclick="changeSlide(1, 5)">&#10095;</div>
+                    </div>
+                    <h5>....And so lot more.</h5>  
+                    <h5>Have a project in mind?Let's work together <a href="#contact">Click here</a>.</h5>
+                </div>
+                <script>
+                    // --- Carousel setup ---
+                    const carousels = {};
+                    document.querySelectorAll('.carousel').forEach(c => {
+                    const id = c.dataset.carousel;
+                    carousels[id] = { index: 0, slides: c.querySelectorAll('.slide') };
+                    });
+
+                    let viewerActive = false;
+
+                    function changeSlide(direction, id) {
+                        if (viewerActive) return; // block carousel when viewer is open
+
+                        const carousel = carousels[id];
+                        const totalSlides = carousel.slides.length;
+
+                        carousel.slides[carousel.index].classList.remove('active');
+                        carousel.index = (carousel.index + direction + totalSlides) % totalSlides;
+                        carousel.slides[carousel.index].classList.add('active');
+                    }
+                </script>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h1>Contact Me</h1>
+            <h2>Thanks for visiting!</h2>
+            <p>I'd really like to hear from you....</p>
+            <div class="social-icons">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=michaelrockbot3@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/2349035628645"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#"><i class="fab fa-reddit-alien"></i></a>
+                <a href="https://github.com/yourusername"><i class="fab fa-github"></i></a>
+            </div>
+
+
+
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; Michael-rockbot-portfolio. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
